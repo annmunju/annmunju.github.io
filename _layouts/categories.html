@@ -3,8 +3,13 @@ layout: default
 ---
 <h2 class="mono">04 / Categories</h2>
 {% for cat in site.categories %}
-<h3 class="mono year">{{ cat[0] }} — {{ cat[1] | size }}</h3>
+<details class="fold" id="{{ cat[0] | slugify }}">
+<summary class="mono">{{ cat[0] }} — {{ cat[1] | size }}</summary>
 {% for post in cat[1] %}
 <div class="row"><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
 {% endfor %}
+</details>
 {% endfor %}
+<script>
+if(location.hash){var d=document.querySelector('details'+location.hash);if(d)d.open=true;}
+</script>

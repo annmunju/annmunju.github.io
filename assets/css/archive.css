@@ -40,3 +40,10 @@ h1.post-title{font-size:36px;line-height:1.25;letter-spacing:-.02em;margin:12px 
 .main-links a{color:var(--ink);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--line);font-size:13px}
 .main-links a:hover{color:var(--link)}
 .main-more{margin-top:24px}.main-more a{color:var(--ink);text-decoration:none}
+.fold{border-bottom:1px solid var(--line)}
+.fold summary{cursor:pointer;padding:16px 0;color:var(--ink);list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::before{content:"+ ";color:var(--muted)}
+.fold[open] summary::before{content:"− "}
+.fold summary:hover{color:var(--link)}
+.fold .row:last-child{border-bottom:0}
