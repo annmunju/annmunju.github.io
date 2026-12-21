@@ -1,0 +1,10 @@
+---
+permalink: /llms.txt
+---
+# ANNMUNJU RECORDS
+
+> 일상과 감정, 생각과 판단의 기록. 공개는 선별해서만.
+
+## Records
+{% for post in site.posts %}- [{{ post.title }}]({{ post.url | absolute_url }}) — {{ post.date | date: "%Y-%m-%d" }}
+{% endfor %}
