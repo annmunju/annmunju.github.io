@@ -41,7 +41,7 @@ flush.size=100
 여기서 `flush.size`는 하나의 S3 오브젝트에 기록할 최대 레코드 수를 지정하는 설정이다. 각 파티션당 1000개의 레코드를 기록한 뒤에 현재 파일을 닫고 S3에 업로드하며 새로운 파일 작성을 시작하도록 설정되었다. 
 
 이를 100으로 수정하고 S3 버킷에 정상 저장되는지 확인했다. 
-![저장확인](sources/project1_Ingest-web-click-log/2025-05-30-카프카-s3-설정/01.png)
+![저장확인](/sources/project1_Ingest-web-click-log/2025-05-30-카프카-s3-설정/01.png)
 
 위와같이 100건씩 나눠서 올바르게 json 파일로 저장되는 것을 확인할 수 있었다.
 
@@ -111,7 +111,7 @@ $ curl -s http://localhost:8083/connectors/s3-sink/status | jq .
 ```
 
 이제 다시 실행된 결과를 확인해보면 다음과 같이 경로가 원하는 시간별로 되어있는 것을 확인할 수 있다.
-![저장확인 최종](sources/project1_Ingest-web-click-log/2025-05-30-카프카-s3-설정/02.png)
+![저장확인 최종](/sources/project1_Ingest-web-click-log/2025-05-30-카프카-s3-설정/02.png)
 
 마지막으로 해당 내용을 확인한 후에 처음 설정한 100건 json 저장을 1000건으로 되돌리고 동일하게 재시작 해주었다. 
 

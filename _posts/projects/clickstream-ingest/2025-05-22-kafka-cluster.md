@@ -144,7 +144,7 @@ curl -X POST http://localhost:8000/ingest \
   -d '{"path":"/foo","tag":"BUTTON","id":"btn1","timestamp":"2025-05-22T09:45:00Z"}'
 ```
 그럼 카프카의 컨슈머에 해당 메시지가 전달되어 출력된다.
-![컨슈머에 출력된 이미지](sources/project1_Ingest-web-click-log/2025-05-22-카프카-클러스터/01.png)
+![컨슈머에 출력된 이미지](/sources/project1_Ingest-web-click-log/2025-05-22-카프카-클러스터/01.png)
 
 > 로컬 테스트 완료!
 
@@ -250,7 +250,7 @@ sudo systemctl start zookeeper.service kafka.service
 ```
 
 > 주키퍼(2181), 카프카(9092)의 포트 모두 동작하고 있다..!
-![포트 번호로 확인](sources/project1_Ingest-web-click-log/2025-05-22-카프카-클러스터/04.png)
+![포트 번호로 확인](/sources/project1_Ingest-web-click-log/2025-05-22-카프카-클러스터/04.png)
 
 ---
 
@@ -271,7 +271,7 @@ sudo systemctl start zookeeper.service kafka.service
 /opt/confluent/bin/kafka-console-consumer --bootstrap-server localhost:9092 --topic clickstream --from-beginning
 ```
 > EC2에서도 로컬과 동일한 테스트 완료!
-![메시지 잘 들어오는거 확인](sources/project1_Ingest-web-click-log/2025-05-22-카프카-클러스터/05.png)
+![메시지 잘 들어오는거 확인](/sources/project1_Ingest-web-click-log/2025-05-22-카프카-클러스터/05.png)
 
 ---
 

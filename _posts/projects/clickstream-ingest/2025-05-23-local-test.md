@@ -196,7 +196,7 @@ $ pkill -f jekyll
 ---
 
 ## 최종 결과 
-![최종 결과](sources/project1_Ingest-web-click-log/2025-05-23-로컬-테스트/03.gif)
+![최종 결과](/sources/project1_Ingest-web-click-log/2025-05-23-로컬-테스트/03.gif)
 - 왼쪽은 컨슈머 동작시에 나타나는 화면
 - 오른쪽 블로그에 접속해서 보거나, 클릭하거나, 스크롤 하면 이에 대한 로그 이벤트가 발생
 - 로그 이벤트는 왼쪽 컨슈머에 출력된다.

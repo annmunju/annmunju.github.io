@@ -279,7 +279,7 @@ OS 동일하게 설정하고 생성하면 attach된 상태로 새로운 vm 인�
   <img src="sources/hands-on/2025-07-01-install-oracle-db/04.png" alt="start db 2" style="height: auto;">
 </div>
 
-![설치 성공](sources/hands-on/2025-07-01-install-oracle-db/05.png)
+![설치 성공](/sources/hands-on/2025-07-01-install-oracle-db/05.png)
 
 ---
 

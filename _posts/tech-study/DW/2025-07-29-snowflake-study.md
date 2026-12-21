@@ -177,7 +177,7 @@ Snowflake는 다음과 같은 반정형 데이터 타입을 지원한다:
 
 ## 8. 성능 최적화: 검색 최적화 서비스(SOS)
 
-Snowflake나 대부분의 DB 엔진은 AND 조건(Conjuncts)에 비해 OR 조건(Disjuncts)이 훨씬 최적화하기 어렵고 성능에 부담을 준다. **SOS(Search Optimization Service)**는 동일 비교(=)나 범위 조건(<, >, BETWEEN)을 빠르게 찾도록 최적화된 서비스다.
+Snowflake나 대부분의 DB 엔진은 AND 조건(Conjuncts)에 비해 OR 조건(Disjuncts)이 훨씬 최적화하기 어렵고 성능에 부담을 준다. **SOS(Search Optimization Service)**는 동일 비교(=)나 범위 조건(\<, \>, BETWEEN)을 빠르게 찾도록 최적화된 서비스다.
 
 ---
 

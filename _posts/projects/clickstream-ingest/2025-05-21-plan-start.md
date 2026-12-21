@@ -37,7 +37,7 @@ M1 맥북을 사용하고 있어서 다음 게시글을 참고해 설치했다.
 
 #### 1.1 Jekyll 테마 포크
 [chirpy-starter 레포](https://github.com/cotes2020/chirpy-starter)에서 템플릿을 가져와 내 새로운 레포를 만든다.
-![템플릿 레포 만들기](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/01.png)
+![템플릿 레포 만들기](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/01.png)
 
 #### 1.2 로컬 클론 및 _config.yml 수정
 ```bash
@@ -63,10 +63,10 @@ comments:
 chirpy-starter는 chripy라는 테마에서 가장 기본적인 사항만 적용된 버전. [github actions 메니페스토 파일](https://github.com/cotes2020/chirpy-starter/blob/main/.github/workflows/pages-deploy.yml)이 작성되어 있어 github에 push하면 **자동으로 배포(CD)할 수 있게 이미 설정**되어 있다다.
 
 이를 적용하기 위해 github 레포 설정에 다음과 같이 **배포 소스를 github actions로 설정**해준다.
-![github pages 설정](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/02.png)
+![github pages 설정](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/02.png)
 
 그럼 **자동으로** main 혹은 master 브랜치로 push할 때 페이지가 **배포** 되는 것을 확인할 수 있다. 
-![github actions](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/03.png)
+![github actions](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/03.png)
 
 ### 2. Ingest 서버 만들기
 
@@ -83,7 +83,7 @@ chirpy-starter는 chripy라는 테마에서 가장 기본적인 사항만 적용
 
 #### 2.2 Lambda 함수
 함수를 생성
-![github actions](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/06.png)
+![github actions](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/06.png)
 함수의 내용은 다음과 같이 구성했다.
 ```python
 import json
@@ -115,7 +115,7 @@ def lambda_handler(event, context):
 </div>
 
 브라우저로 다른 도메인(프론트엔드)에서 API Gateway로 직접 요청할 때 보안 정책(CORS)에 의해 차단되지 않도록 허용 설정이 필요하다. **CORS 설정**은 아래와 같이 진행했다.
-![CORS](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/09.png)
+![CORS](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/09.png)
 
 #### 2.4 curl 테스트
 ```bash
@@ -182,7 +182,7 @@ Invoke URL로 테스트해본 결과 정상 응답이 출력되는 것을 확인
 
 #### 3.3 github actions에 Secrets 추가
 _includes/clickstream.html 스니펫 파일에 적용된 "**INGEST_API_GATEWAY_URL**"는 github actions 수행시에 **수정될 수 있게** 실제 값을 변수(secrets)로 추가했다.
-![github actions secrets 추가](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/10.png)
+![github actions secrets 추가](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/10.png)
 
 변수로 추가한 후 기존 **github actions workflow 메니페스토 파일**에
 ```yml
@@ -197,11 +197,11 @@ sed로 문자열을 변경하도록 위 내용을 빌드 전에 추가해 반영
 
 1. 브라우저 Network 탭 확인
 GitHub Pages로 배포된 이 블로그에 접속한 뒤, 클릭 이벤트 발생 시 `/ingest`로 POST 요청이 정상적으로 전송되는지 확인  
-![네트워크 요청 결과](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/11.png)
+![네트워크 요청 결과](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/11.png)
 
 2. Lambda 로그(CW Logs) 확인
 AWS 콘솔 → CloudWatch → 로그 그룹 `/aws/lambda/clickstream-ingest` 에서 실제 페이로드가 기록되었는지 확인
-![lambda logs](sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/12.png)
+![lambda logs](/sources/project1_Ingest-web-click-log/2025-05-21-판-벌리기/12.png)
 
 ## 결론 및 이후 계획
 

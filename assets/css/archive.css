@@ -61,3 +61,30 @@ h1.post-title{font-size:36px;line-height:1.25;letter-spacing:-.02em;margin:12px 
 .idx-btn{background:none;border:0;padding:2px 4px;cursor:pointer;font:inherit;color:var(--muted)}
 .idx-btn:hover{color:var(--link)}
 .idx-btn.is-active{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* markdown body */
+.body{font-size:16px;overflow-wrap:break-word}
+.body p{margin:0 0 1.1em}
+.body h1{font-size:28px;line-height:1.3;margin:48px 0 16px;letter-spacing:-.01em}
+.body h2{margin:48px 0 14px;line-height:1.35}
+.body h3{margin:36px 0 12px;line-height:1.4}
+.body h4{font-size:16px;margin:28px 0 10px}
+.body h5,.body h6{font-size:14px;margin:24px 0 8px;color:var(--muted)}
+.body ul,.body ol{margin:0 0 1.1em;padding-left:1.4em}
+.body li{margin:0 0 .35em}
+.body li>p{margin:0 0 .5em}
+.body li>ul,.body li>ol{margin:.35em 0 .5em}
+.body hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.body img{display:block;margin:24px auto;border:1px solid var(--line)}
+.body a{text-underline-offset:3px;word-break:break-all}
+.body :not(pre)>code{background:#f2f2f2;padding:.12em .35em;border-radius:3px;word-break:break-all}
+.body pre{border:1px solid var(--line);border-radius:4px;margin:0 0 1.2em}
+.body pre code{background:none;padding:0}
+.body table{margin:0 0 1.2em;font-size:14px;width:100%}
+.body th{background:#f6f6f6;text-align:left}
+.body blockquote{margin:0 0 1.2em;padding:4px 0 4px 16px}
+.body blockquote p:last-child{margin-bottom:0}
+.body .prompt-tip,.body .prompt-info,.body .prompt-warning,.body .prompt-danger{border-left:3px solid var(--ink);background:#f6f6f6;padding:12px 16px}
+.body input[type=checkbox]{margin-right:6px}
+.body details{margin:0 0 1.1em}
+.body summary{cursor:pointer}

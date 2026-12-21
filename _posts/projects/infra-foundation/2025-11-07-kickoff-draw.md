@@ -15,7 +15,7 @@ migrated_at: 2026-12-21
 
 지난번 글에서는 주요 목표와 실습 요건들을 정의하는 사전 작업을 진행했다. 해당 요건에 맞는 GKE 기반 아키텍처를 직접 그려보았다.
 
-![architecture_v1](sources\project2_kickoff\architecture_v1.png)
+![architecture_v1](/sources/project2_kickoff/architecture_v1.png)
 
 이번 글은 아키텍처를 세부적으로 소개하면서 지난번 정의한 실습 요건에 맞추어서 작성해보려고 한다.
 
