@@ -35,6 +35,7 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - Portfolio
 jekyll-archives:
   enabled: [categories]
   layouts:
