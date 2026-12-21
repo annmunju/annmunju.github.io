@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<h2 class="mono">{{ page.title }}</h2>
+{% for post in page.posts %}
+<div class="row"><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
+{% endfor %}

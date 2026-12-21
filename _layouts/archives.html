@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<h2 class="mono">03 / Archives — {{ site.posts | size }} records</h2>
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}
+<h3 class="mono year">{{ year.name }}</h3>
+{% for post in year.items %}
+<div class="row"><span class="mono">{{ post.date | date: "%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="mono meta">{{ post.categories | first }}</span></div>
+{% endfor %}
+{% endfor %}

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<h2 class="mono">05 / Tags</h2>
+<p class="tag-cloud">{% for tag in site.tags %}<a class="mono" href="#{{ tag[0] | slugify }}">#{{ tag[0] }} ({{ tag[1] | size }})</a> {% endfor %}</p>
+{% for tag in site.tags %}
+<h3 class="mono year" id="{{ tag[0] | slugify }}">#{{ tag[0] }} — {{ tag[1] | size }}</h3>
+{% for post in tag[1] %}
+<div class="row"><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
+{% endfor %}
+{% endfor %}

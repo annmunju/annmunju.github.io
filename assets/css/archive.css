@@ -1,15 +1,36 @@
 :root{--ink:#111;--muted:#666;--line:#ddd;--link:#0645ad}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,"Segoe UI","Noto Sans KR",sans-serif;line-height:1.6}
-.wrap{max-width:860px;margin:0 auto;padding:64px 24px 96px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,"Segoe UI","Noto Sans KR",sans-serif;line-height:1.7}
+a{color:var(--link)}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--muted)}
-h1{font-size:40px;margin:8px 0 4px;letter-spacing:-.02em}
-.tagline{color:var(--muted);margin:0 0 48px}
-nav{display:flex;gap:20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:56px}
-nav a{color:var(--ink);text-decoration:none}
-h2{font-size:14px;margin:64px 0 16px}
-.row{display:grid;grid-template-columns:52px 96px 1fr auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
-.row a{color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
-.row a:hover{color:var(--link)}
-.meta{white-space:nowrap}
-@media(max-width:640px){.row{grid-template-columns:40px 1fr}.row .meta{grid-column:2}}
-footer{margin-top:80px;border-top:1px solid var(--line);padding-top:16px}
+.shell{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1180px;margin:0 auto}
+.side{position:sticky;top:0;height:100vh;overflow:auto;padding:48px 24px;border-right:1px solid var(--line)}
+.site-title{display:block;font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--ink);text-decoration:none;margin:8px 0 4px}
+.tagline{color:var(--muted);font-size:14px;margin:0 0 32px}
+.side-nav{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--ink);padding-top:16px}
+.side-nav a{color:var(--ink);text-decoration:none}.side-nav a:hover{color:var(--link)}
+.toc{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:8px;text-transform:none;letter-spacing:0}
+.toc p{text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px}
+.toc a{color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink)}
+.toc .toc-h3{padding-left:14px}
+.side footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px}
+.main{padding:64px 48px 96px;min-width:0;max-width:860px}
+h1.post-title{font-size:36px;line-height:1.25;letter-spacing:-.02em;margin:12px 0 32px}
+.main h2{font-size:14px;margin:56px 0 16px}.main h2:first-child{margin-top:0}
+.main h3.year{margin:40px 0 8px;color:var(--ink)}
+.body h2{font-size:24px;text-transform:none;letter-spacing:-.01em;font-family:inherit;color:var(--ink)}
+.body h3{font-size:19px}
+.body img{max-width:100%;height:auto}
+.body pre{overflow:auto;background:#f6f6f6;padding:16px;font-size:13px;line-height:1.5}
+.body code{font-family:ui-monospace,Menlo,monospace;font-size:.92em}
+.body table{border-collapse:collapse;display:block;overflow:auto}
+.body th,.body td{border:1px solid var(--line);padding:6px 10px}
+.body blockquote{border-left:2px solid var(--ink);margin-left:0;padding-left:16px;color:var(--muted)}
+.row{display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.row-home{grid-template-columns:52px 96px 1fr auto}
+.row a{color:var(--ink);text-decoration:none;font-weight:600;font-size:17px}
+.row a:hover{color:var(--link)}.meta{white-space:nowrap}
+.post-nav{display:flex;justify-content:space-between;gap:16px;margin-top:72px;border-top:1px solid var(--line);padding-top:16px;text-transform:none;letter-spacing:0}
+.post-nav a{color:var(--ink);text-decoration:none}
+.tag-cloud a{color:var(--ink);text-decoration:none;margin-right:8px;line-height:2}
+@media(max-width:820px){.shell{grid-template-columns:1fr}.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:32px 24px}.side-nav{flex-direction:row;flex-wrap:wrap}.toc{display:none}.main{padding:40px 24px 72px}.row{grid-template-columns:84px 1fr}.row .meta{grid-column:2}}
