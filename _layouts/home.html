@@ -1,16 +1,58 @@
 ---
 layout: default
 ---
-<h2 class="mono">01 / Index — {{ site.posts | size }} records in the archive</h2>
+<h2 class="mono">01 / Index — <span id="idx-count">{{ site.posts | size }}</span> records</h2>
+<div class="idx-controls mono" role="group" aria-label="Index controls">
+  <span class="idx-group">
+    <button type="button" class="idx-btn is-active" data-filter="ALL">[ALL]</button>
+    <button type="button" class="idx-btn" data-filter="DATA">[DATA]</button>
+    <button type="button" class="idx-btn" data-filter="AI">[AI]</button>
+    <button type="button" class="idx-btn" data-filter="PROJECT">[PROJECT]</button>
+    <button type="button" class="idx-btn" data-filter="ESSAY">[ESSAY]</button>
+  </span>
+  <span class="idx-group">
+    <button type="button" class="idx-btn is-active" data-sort="desc">[NEWEST]</button>
+    <button type="button" class="idx-btn" data-sort="asc">[OLDEST]</button>
+  </span>
+</div>
+<div id="idx-list">
 {% assign total = site.posts | size %}
 {% for post in site.posts %}
 {% assign num = total | minus: forloop.index0 %}
 {% assign words = post.content | strip_html | number_of_words %}
 {% assign mins = words | divided_by: 200 | plus: 1 %}
-<div class="row row-home">
+<div class="row row-home" data-num="{{ num }}" data-cat="{{ post.categories | first | upcase }}">
 <span class="mono">{{ num | prepend: '000' | slice: -3, 3 }}</span>
 <span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span>
 <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-<span class="mono meta">{{ post.categories | join: " &gt; " }} · {{ mins }} min · from {{ post.source_channel | default: "GitHub" }}</span>
+<span class="mono meta">{{ post.categories | join: " &gt; " }} · {{ mins }} min</span>
 </div>
 {% endfor %}
+</div>
+<script>
+(function(){
+  var list=document.getElementById('idx-list');
+  var rows=Array.prototype.slice.call(list.children);
+  var count=document.getElementById('idx-count');
+  var filter='ALL', sort='desc';
+  function apply(){
+    var visible=rows.filter(function(r){return filter==='ALL'||r.dataset.cat===filter;});
+    visible.sort(function(a,b){return sort==='desc'?b.dataset.num-a.dataset.num:a.dataset.num-b.dataset.num;});
+    rows.forEach(function(r){r.style.display='none';});
+    visible.forEach(function(r){r.style.display='';list.appendChild(r);});
+    count.textContent=visible.length;
+  }
+  document.querySelectorAll('[data-filter]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('[data-filter]').forEach(function(x){x.classList.remove('is-active');});
+      b.classList.add('is-active');filter=b.dataset.filter;apply();
+    });
+  });
+  document.querySelectorAll('[data-sort]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('[data-sort]').forEach(function(x){x.classList.remove('is-active');});
+      b.classList.add('is-active');sort=b.dataset.sort;apply();
+    });
+  });
+})();
+</script>

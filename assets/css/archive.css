@@ -56,3 +56,8 @@ h1.post-title{font-size:36px;line-height:1.25;letter-spacing:-.02em;margin:12px 
 .main-title{font-size:44px;letter-spacing:-.02em;margin:0 0 40px}
 .main-links{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--ink);padding-top:16px;margin-bottom:56px}
 .main-links a{color:var(--ink);text-decoration:none}
+.idx-controls{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:8px}
+.idx-group{display:flex;gap:4px;flex-wrap:wrap}
+.idx-btn{background:none;border:0;padding:2px 4px;cursor:pointer;font:inherit;color:var(--muted)}
+.idx-btn:hover{color:var(--link)}
+.idx-btn.is-active{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
