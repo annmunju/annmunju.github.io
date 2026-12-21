@@ -8,7 +8,7 @@ layout: default
 <div class="body">{{ content }}</div>
 <nav class="post-nav mono">
 {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
-<a href="{{ '/' | relative_url }}">Index</a>
+<a href="{{ '/posts/' | relative_url }}">Index</a>
 {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
 </nav>
 </article>
