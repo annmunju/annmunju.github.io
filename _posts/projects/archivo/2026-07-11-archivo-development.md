@@ -3,12 +3,12 @@ title: "ARCHIVO 개발기: 링크 저장부터 AI 분류와 UX 개선까지"
 description: 링크 저장 서비스의 구조, AI 처리, 배포, 사용성 개선을 정리한 기록
 author: annmunju
 date: 2026-07-11 11:39:43 +0900
-categories: [Hands On, ARCHIVO]
-tags: [archivo, expo, fastapi, ai, postgres, aws, ux, qa, product]
+categories: [PROJECT, ARCHIVO]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 6월에는 ARCHIVO라는 서비스를 시작했다. 인터넷에서 발견한 링크를 저장하고 내용을 요약한 후 카테고리로 정리해주는 앱이다. 프로젝트를 시작한 뒤 기본 구조를 만들고 AI 처리와 문서 관리 기능을 붙였다. 실제로 써보며 화면을 다듬은 과정을 적어본다.
 

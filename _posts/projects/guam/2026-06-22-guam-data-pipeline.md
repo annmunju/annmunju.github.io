@@ -3,12 +3,12 @@ title: "GUAM의 GPU 데이터 파이프라인과 피처 엔지니어링"
 description: CudfDataset, CudfReader와 GPU-native 변환기를 구현한 기록
 author: annmunju
 date: 2026-06-22 21:12:23 +0900
-categories: [Hands On, GUAM]
-tags: [guam, rapids, cudf, gpu, data-pipeline, feature-engineering, transformer]
+categories: [AI, GUAM]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 GUAM의 기본 구조가 잡힌 뒤에는 다양한 입력 데이터를 GPU-native Dataset으로 바꾸고 모델이 사용할 피처로 변환하는 계층을 구현했다. CudfDataset과 CudfReader부터 numeric, datetime, target encoding까지 이어지는 작업을 적어본다.
 

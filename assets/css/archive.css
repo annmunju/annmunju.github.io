@@ -47,3 +47,12 @@ h1.post-title{font-size:36px;line-height:1.25;letter-spacing:-.02em;margin:12px 
 .fold[open] summary::before{content:"− "}
 .fold summary:hover{color:var(--link)}
 .fold .row:last-child{border-bottom:0}
+
+.fold{border-bottom:1px solid var(--line);padding:10px 0}
+.fold summary{cursor:pointer;color:var(--ink);font-size:13px;padding:6px 0}
+.fold-big>summary{font-weight:700}
+.fold-small{margin-left:20px;border-bottom:0}
+.fold-small .row{margin-left:20px}
+.main-title{font-size:44px;letter-spacing:-.02em;margin:0 0 40px}
+.main-links{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--ink);padding-top:16px;margin-bottom:56px}
+.main-links a{color:var(--ink);text-decoration:none}

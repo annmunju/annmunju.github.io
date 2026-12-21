@@ -3,12 +3,12 @@ title: "RAPIDS로 시작한 GPU 기반 머신러닝 공부"
 description: RAPIDS와 GPU 머신러닝 도구를 비교하며 AutoML로 확장한 기록
 author: annmunju
 date: 2026-02-04 23:44:55 +0900
-categories: [기술 공부 기록, ML]
-tags: [rapids, gpu, cudf, cuml, cupy, xgboost, scikit-learn]
+categories: [AI, ML]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 RAPIDS를 공부하면서 GPU 기반 데이터 분석과 머신러닝을 처음부터 다시 살펴보았다. GPU를 왜 써야 하는지부터 cuDF와 cuML이 어떤 방식으로 동작하는지와 기존에 사용하던 scikit-learn 기반으로 구현한 XGBoost와 무엇이 다른지 차례대로 적어보려고 한다.
 

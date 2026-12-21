@@ -3,12 +3,12 @@ title: 머신러닝 이론 및 데이터 처리
 description: 기본 개념 공부 정리
 author: annmunju
 date: 2022-03-19 12:05:00 +0900
-categories: [기술 공부 기록, ML]
-tags: [ml, data, preprocessing]
+categories: [AI, ML]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 

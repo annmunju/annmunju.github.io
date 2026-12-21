@@ -11,8 +11,6 @@ layout: default
 <span class="mono">{{ num | prepend: '000' | slice: -3, 3 }}</span>
 <span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span>
 <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-<span class="mono meta">{{ post.categories | first | default: "notes" }} · {{ mins }} min · from {{ post.source_channel | default: "GitHub" }}</span>
+<span class="mono meta">{{ post.categories | join: " &gt; " }} · {{ mins }} min · from {{ post.source_channel | default: "GitHub" }}</span>
 </div>
 {% endfor %}
-<h2 class="mono">02 / About</h2>
-<p>일상과 감정, 생각과 판단의 기록. 공개는 선별해서만, 형태는 그때그때 다르게.</p>

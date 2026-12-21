@@ -3,12 +3,12 @@ title: Infra end-to-end 배우기 1) 프로젝트 기획
 description: GCP 엔터프라이즈 인프라 설계 및 GKE 기반 Airflow 배포 실습
 author: annmunju
 date: 2025-09-23 14:29:00 +0900
-categories: [Hands On, GCP Infra 구축 실습]
-tags: [infra, airflow, k8s]
+categories: [PROJECT, GCP Infra 구축 실습]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 > **Hands-on 실습: GCP 환경에서 엔터프라이즈급 인프라를 직접 설계하고 운영해보자**

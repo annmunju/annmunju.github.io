@@ -1,15 +1,28 @@
 ---
 layout: default
 ---
-<h2 class="mono">04 / Categories</h2>
-{% for cat in site.categories %}
-<details class="fold" id="{{ cat[0] | slugify }}">
-<summary class="mono">{{ cat[0] }} — {{ cat[1] | size }}</summary>
-{% for post in cat[1] %}
+<h2 class="mono">04 / Topics</h2>
+{% assign bigs = "DATA,AI,PROJECT,ESSAY" | split: "," %}
+{% for big in bigs %}
+{% assign posts = site.categories[big] %}
+<details class="fold fold-big" id="{{ big | slugify }}">
+<summary class="mono">{{ big }} — {{ posts | size }}</summary>
+{% assign smalls = "" | split: "," %}
+{% for post in posts %}
+{% assign s = post.categories[1] %}
+{% unless smalls contains s %}{% assign smalls = smalls | push: s %}{% endunless %}
+{% endfor %}
+{% for small in smalls %}
+{% assign sposts = site.categories[small] | where_exp: "post", "post.categories[0] == big" %}
+<details class="fold fold-small" id="{{ small | slugify }}">
+<summary class="mono">{{ big }} &gt; {{ small }} — {{ sposts | size }}</summary>
+{% for post in sposts %}
 <div class="row"><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
 {% endfor %}
 </details>
 {% endfor %}
+</details>
+{% endfor %}
 <script>
-if(location.hash){var d=document.querySelector('details'+location.hash);if(d)d.open=true;}
+if(location.hash){var d=document.querySelector('details'+location.hash);if(d){d.open=true;var p=d.parentElement.closest('details');if(p)p.open=true;}}
 </script>

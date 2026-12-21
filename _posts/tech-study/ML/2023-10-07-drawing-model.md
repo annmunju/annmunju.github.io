@@ -3,12 +3,12 @@ title: A Neural Representation of Sketch Drawings, 2017
 description: Drawing Model Review
 author: annmunju
 date: 2023-10-07 12:05:00 +0900
-categories: [기술 공부 기록, Paper]
-tags: [dl, drawing, ai, rnn, paper]
+categories: [AI, Paper]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 📖 David Ha, Douglas Eck. A Neural Representation of Sketch Drawings, 2017.

@@ -3,12 +3,12 @@ title: Snowflake Onboarding
 description: 스노우플레이크 이해하기
 author: annmunju
 date: 2025-07-29 16:31:00 +0900
-categories: [기술 공부 기록, DW]
-tags: [snowflake, dw]
+categories: [DATA, DW]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 > SnowPro Core 자격증 준비를 위한 개념 공부

@@ -3,12 +3,12 @@ title: Infra end-to-end 배우기 2) 아키텍처 그리기
 description: GCP 엔터프라이즈 GKE 기반 인프라 설계하기
 author: annmunju
 date: 2025-11-07 15:32:00 +0900
-categories: [Hands On, GCP Infra 구축 실습]
-tags: [infra, airflow, k8s]
+categories: [PROJECT, GCP Infra 구축 실습]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 > **Hands-on 실습: 아키텍처 그리기**

@@ -3,12 +3,12 @@ title: 머신 러닝 데이터 전처리
 description: 전처리 방식 알고 가기
 author: annmunju
 date: 2024-01-17 12:05:00 +0900
-categories: [기술 공부 기록, ML]
-tags: [ml, preprocessing]
+categories: [AI, ML]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 ## 변수 전처리

@@ -1,15 +1,5 @@
 ---
 layout: default
 ---
-<h2 class="mono">05 / Tags</h2>
-{% for tag in site.tags %}
-<details class="fold" id="{{ tag[0] | slugify }}">
-<summary class="mono">#{{ tag[0] }} — {{ tag[1] | size }}</summary>
-{% for post in tag[1] %}
-<div class="row"><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
-{% endfor %}
-</details>
-{% endfor %}
-<script>
-if(location.hash){var d=document.querySelector('details'+location.hash);if(d)d.open=true;}
-</script>
+<p class="mono"><a href="{{ '/categories/' | relative_url }}">04 / Topics</a></p>
+<script>location.replace("{{ '/categories/' | relative_url }}");</script>

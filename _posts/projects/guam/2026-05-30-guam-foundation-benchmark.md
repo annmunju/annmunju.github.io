@@ -3,12 +3,12 @@ title: "GUAM 설계하기: GPU 기반 AutoML의 아키텍처와 벤치마크"
 description: GPU AutoML 라이브러리의 모듈 계약, 협업 구조, 벤치마크를 정리한 기록
 author: annmunju
 date: 2026-05-30 22:06:56 +0900
-categories: [Hands On, GUAM]
-tags: [guam, automl, rapids, gpu, python, benchmark, kaggle]
+categories: [AI, GUAM]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 RAPIDS와 AutoGluon을 공부한 뒤 GPU 위에서 동작하는 AutoML 라이브러리를 직접 만들어보기로 했다. 프로젝트의 기본 구조와 모듈 계약을 정하고, 같은 조건에서 모델을 비교하기 위한 벤치마크 러너를 만든 과정을 적어본다.
 

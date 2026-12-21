@@ -3,12 +3,12 @@ title: Snowflake Snowpro Core 준비
 description: 덤프 자주 나오는 개념 정리
 author: annmunju
 date: 2025-07-29 19:57:00 +0900
-categories: [기술 공부 기록, DW]
-tags: [snowflake, dw]
+categories: [DATA, DW]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 이번 글은 Snowflake의 핵심 개념 부터 덤프에 자주 나오는 개념 위주로 정리한 내용이다.

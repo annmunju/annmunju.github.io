@@ -1,13 +1,12 @@
 ---
 layout: default
 ---
-<p class="mono">Annmunju Records</p>
-<h1 class="main-title">{{ site.title }}</h1>
-<p class="main-lead">일상과 감정, 생각과 판단의 기록. 공개는 선별해서만, 형태는 그때그때 다르게.</p>
+<h1 class="main-title">ANNMUNJU</h1>
 <nav class="main-links mono">
-<a href="{{ '/posts/' | relative_url }}">01 Index — 전체 기록 {{ site.posts | size }}개</a>
+<a href="{{ '/posts/' | relative_url }}">01 Index — {{ site.posts | size }}</a>
 <a href="{{ '/about/' | relative_url }}">02 About</a>
 <a href="{{ '/archives/' | relative_url }}">03 Archives</a>
+<a href="{{ '/categories/' | relative_url }}">04 Topics</a>
 </nav>
 <h2 class="mono">Recent records</h2>
 {% assign total = site.posts | size %}
@@ -17,9 +16,7 @@ layout: default
 <span class="mono">{{ num | prepend: '000' | slice: -3, 3 }}</span>
 <span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span>
 <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-<span class="mono meta">{{ post.categories | first | default: "notes" }}</span>
+<span class="mono meta">{{ post.categories | join: " &gt; " }}</span>
 </div>
 {% endfor %}
 <p class="mono main-more"><a href="{{ '/posts/' | relative_url }}">All records →</a></p>
-
-

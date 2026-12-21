@@ -3,12 +3,12 @@ title: 웹 클릭스트림 수집하기 3) 수집 로그 구체화
 description: 진짜 쓸모있는 로그 저장. JS 코드까지 적용하기
 author: annmunju
 date: 2025-05-23 15:07:00 +0900
-categories: [Hands On, 웹 클릭 로그 수집]
-tags: [data, log]
+categories: [DATA, 웹 클릭 로그 수집]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 > 뭘 쌓을 것인가 정하기

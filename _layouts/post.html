@@ -2,9 +2,8 @@
 layout: default
 ---
 <article>
-<p class="mono">{{ page.date | date: "%Y.%m.%d" }} · {{ page.categories | join: ", " }} · from {{ page.source_channel | default: "GitHub" }}</p>
+<p class="mono">{{ page.date | date: "%Y.%m.%d" }} · {{ page.categories | join: " &gt; " }} · from {{ page.source_channel | default: "GitHub" }}</p>
 <h1 class="post-title">{{ page.title }}</h1>
-{% if page.tags %}<p class="mono">{% for tag in page.tags %}#{{ tag }} {% endfor %}</p>{% endif %}
 <div class="body">{{ content }}</div>
 <nav class="post-nav mono">
 {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}

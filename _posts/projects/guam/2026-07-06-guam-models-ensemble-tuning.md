@@ -3,12 +3,12 @@ title: "GUAM의 AutoML 모델 계층: GPU 모델, 앙상블, 하이퍼파라미�
 description: MLAlgo 계약부터 GPU 모델, stacking, blender, ParamsTuner까지의 구현 기록
 author: annmunju
 date: 2026-07-06 00:21:43 +0900
-categories: [Hands On, GUAM]
-tags: [guam, automl, xgboost, tabpfn, tabicl, ensemble, tuning]
+categories: [AI, GUAM]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 데이터 파이프라인이 어느 정도 정리된 뒤에는 실제 GPU 모델을 연결하고 여러 모델의 예측을 합치는 stacking과 blender를 구현했다. 이후 하이퍼파라미터를 탐색하기 위한 ParamsTuner까지 이어진 과정을 적어본다.
 

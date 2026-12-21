@@ -3,12 +3,12 @@ title: Oracle database 사용기
 description: 유저 생성 및 파이썬 패키지 oracledb 조작
 author: annmunju
 date: 2025-07-04 20:45:00 +0900
-categories: [Hands On, DB 구축]
-tags: [Oracle, DB]
+categories: [DATA, DB 구축]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 생성한 오라클 데이터베이스에서 사용할 PDB 컨테이너에 접속해 유저를 만들고 해당 유저를 기반으로 파이썬 oracle 연결 패키지를 활용해 DML 명령을 실행시켜보려고 한다.

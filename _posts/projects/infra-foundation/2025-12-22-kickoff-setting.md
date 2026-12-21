@@ -3,12 +3,12 @@ title: Infra end-to-end 배우기 4) 프로젝트 생성 및 기본 설정
 description: GCP 기반 인프라 세팅 (1)
 author: annmunju
 date: 2025-12-29 22:03:28 +0900
-categories: [Hands On, GCP Infra 구축 실습]
-tags: [infra, airflow, k8s]
+categories: [PROJECT, GCP Infra 구축 실습]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 지난번 정리했던 체크리스트를 바탕으로 실제 작성했던 스크립트를 공유하고자 한다.  

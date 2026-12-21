@@ -3,12 +3,12 @@ title: Remindy iOS 홈 위젯 만들기
 description: 리마인더를 앱 밖에서도 확인하기 위한 위젯 MVP
 author: annmunju
 date: 2026-07-17 11:39:13 +0900
-categories: [Hands On, REMINDY]
-tags: [remindy, ios, widget, expo, react-native]
+categories: [PROJECT, REMINDY]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 Remindy의 기본 앱 흐름이 만들어진 뒤에는 사용자가 앱을 직접 열지 않아도 리마인더를 확인할 수 있도록 iOS 홈 위젯을 만들기 시작했다. 위젯 MVP를 만들면서 네이티브 타깃과 데이터 공유를 어떻게 다뤘는지 적어본다.
 

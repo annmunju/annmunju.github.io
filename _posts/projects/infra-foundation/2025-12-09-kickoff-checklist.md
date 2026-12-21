@@ -3,12 +3,12 @@ title: Infra end-to-end 배우기 3) 체크리스트 작성하기
 description: GCP 엔터프라이즈 인프라 코드 구현 순서
 author: annmunju
 date: 2025-12-09 12:42:00 +0900
-categories: [Hands On, GCP Infra 구축 실습]
-tags: [infra, airflow, k8s]
+categories: [PROJECT, GCP Infra 구축 실습]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 > **Hands-on 실습: 체크리스트 작성**

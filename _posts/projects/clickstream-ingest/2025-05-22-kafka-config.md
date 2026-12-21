@@ -3,12 +3,12 @@ title: "[study] 카프카 설치하면서 알게 된 내용 정리"
 description: 내부 동작 원리와 용어 등
 author: annmunju
 date: 2025-05-22 19:49:00 +0900
-categories: [Hands On, 웹 클릭 로그 수집]
-tags: [kafka]
+categories: [DATA, 웹 클릭 로그 수집]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 ## 들어가며: 카프카 설정하며 알고 싶었던 내용 정리

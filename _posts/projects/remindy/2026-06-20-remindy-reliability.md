@@ -3,12 +3,12 @@ title: "Remindy 안정화하기: 오프라인 우선 저장과 알림 신뢰성"
 description: 캐시, 동기화, 알림 fallback, AI 태그 기능을 구현한 기록
 author: annmunju
 date: 2026-06-20 13:29:08 +0900
-categories: [Hands On, REMINDY]
-tags: [remindy, offline-first, cache, sync, notification, retry, tag, ai, ux]
+categories: [PROJECT, REMINDY]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 Remindy의 기본 기능이 돌아가기 시작하자 네트워크가 끊겼을 때와 알림 발송이 실패했을 때를 살펴보기 시작했다. 캐시와 동기화, 알림 retry와 fallback, AI 추천 태그를 적용하면서 겪었던 문제를 한 흐름으로 적어본다.
 

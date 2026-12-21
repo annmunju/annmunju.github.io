@@ -3,12 +3,12 @@ title: if kakao 2023 주요 세선 요약
 description: 인상 깊게 본 내용 정리
 author: annmunju
 date: 2023-08-26 15:25:00 +0900
-categories: [회고 및 에세이, 컨퍼런스]
-tags: [ifkakao, dl, ai]
+categories: [ESSAY, 컨퍼런스]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 ## [실험을 잘한다는 것은 무엇일까?](https://if.kakao.com/2022/session/4)

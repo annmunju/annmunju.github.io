@@ -3,12 +3,12 @@ title: Snowflake 사용 실험
 description: Insert 로 데이터 추가하기 vs Copy 로 데이터 추가하기
 author: annmunju
 date: 2026-01-25 15:20:10 +0900
-categories: [기술 공부 기록, DW]
-tags: [snowflake, dw]
+categories: [DATA, DW]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 업무를 진행하며 데이터 웨어하우스에 로그를 효율적으로 적재하는 방법에 대해 고민하게 되었다.  

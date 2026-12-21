@@ -3,12 +3,12 @@ title: Oracle Exadata to Snowflake
 description: 모던 데이터웨어하우스로의 마이그레이션
 author: annmunju
 date: 2025-11-07 09:39:00 +0900
-categories: [기술 공부 기록, DW]
-tags: [oracle, snowflake, dw]
+categories: [DATA, DW]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 전통적 데이터 웨어하우스 역할을 한 Exadata와 모던 데이터 웨어하우스 Snowflake를 비교하고 이를 마이그레이션 하는 전체 과정을 정리해보려고 한다. 가장 먼저 Exadata를 이해하고 이걸 왜 Snowflake로 마이그레이션 하고자 하는지 배경이 되는 설명부터 마이그레이션의 개괄적인 과정을 이어 설명한다.

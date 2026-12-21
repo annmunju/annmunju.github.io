@@ -3,12 +3,12 @@ title: 웹 클릭스트림 수집하기 2) 카프카 클러스터 구축
 description: 로컬 개발 환경에서 테스트 하고 클라우드로 띄우기 까지
 author: annmunju
 date: 2025-05-22 19:17:00 +0900
-categories: [Hands On, 웹 클릭 로그 수집]
-tags: [develop, kafka]
+categories: [DATA, 웹 클릭 로그 수집]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 > **최소한의 비용을 지불하면서 카프카 사용해보기**

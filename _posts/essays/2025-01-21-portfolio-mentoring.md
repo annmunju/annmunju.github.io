@@ -3,12 +3,12 @@ title: 포트폴리오 멘토링
 description: 일을 잘하는 방법과 포트폴리오 구성 등
 author: annmunju
 date: 2025-01-21 12:05:00 +0900
-categories: [회고 및 에세이, 기록]
-tags: [diary, essay]
+categories: [ESSAY, 기록]
 pin: false
 math: true
 mermaid: false
 comments: true
+migrated_at: 2026-12-21
 ---
 
 ## 서론

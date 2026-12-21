@@ -3,12 +3,12 @@ title: "AutoGluon으로 시작한 AutoML과 벤치마크 실험"
 description: Tabular, Time Series, OpenML 실험을 통해 AutoML의 구조를 공부한 기록
 author: annmunju
 date: 2026-04-22 22:17:28 +0900
-categories: [기술 공부 기록, ML]
-tags: [automl, autogluon, time-series, chronos, openml, benchmark]
+categories: [AI, ML]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 모델 선택과 튜닝을 자동화하는 AutoML을 공부했다. 오픈소스 AutoGluon의 Tabular 기능에서 시작해 시계열 예측과 OpenML 실험까지 진행했던 내용을 한 글에 이어서 적어본다.
 

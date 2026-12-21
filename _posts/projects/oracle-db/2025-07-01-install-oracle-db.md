@@ -3,12 +3,12 @@ title: Oracle database 19c 설치
 description: GCP 인스턴스에 직접 DB 설치하기
 author: annmunju
 date: 2025-07-01 20:45:00 +0900
-categories: [Hands On, DB 구축]
-tags: [Oracle, DB]
+categories: [DATA, DB 구축]
 pin: false
 math: true
 mermaid: true
 comments: true
+migrated_at: 2026-12-21
 ---
 
 Oracle Linux 8 기반의 GCP VM에 Oracle Database 19c를 수동 설치하고,  

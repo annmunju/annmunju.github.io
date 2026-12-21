@@ -3,12 +3,12 @@ title: solvesql 문제 풀이
 description: 문제 풀이 목록
 author: annmunju
 date: 2025-06-26 17:31:00 +0900
-categories: [기술 공부 기록, DE]
-tags: [sql]
+categories: [DATA, DE]
 pin: false
 math: true
 mermaid: false
 comments: false
+migrated_at: 2026-12-21
 ---
 
 > solvesql 공개된 문제로 SQL 쿼리 연습하기

@@ -3,12 +3,12 @@ title: "Remindy 만들기: 리마인더 앱의 시작과 핵심 기능"
 description: 초기 앱 구조부터 AI 알림, 인증, 알림 시스템까지 구현한 기록
 author: annmunju
 date: 2026-05-17 15:39:55 +0900
-categories: [Hands On, REMINDY]
-tags: [remindy, expo, react-native, ai, authentication, notification, product]
+categories: [PROJECT, REMINDY]
 pin: false
 math: true
 mermaid: true
 comments: false
+migrated_at: 2026-12-21
 ---
 올해 4월부터 Remindy라는 리마인더 앱을 만들기 시작했다. 해야 할 일을 직접 정리하고 알람을 설정하는 방식에서 조금 벗어나 자연어로 입력한 내용을 AI가 정리해 알림으로 연결하는 앱을 만들어보고 싶었다. 초기 화면을 만들고 AI와 인증, 알림을 붙여간 과정을 순서대로 적어본다.
 
